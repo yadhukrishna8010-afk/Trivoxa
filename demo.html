@@ -1,0 +1,1338 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Store</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+
+        /* =========================
+           SLIDER
+        ========================= */
+
+        #slider {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .slider-track {
+            display: flex;
+            width: max-content;
+            animation: slide 20s linear infinite;
+        }
+
+        .card {
+            width: 300px;
+            height: 220px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 15px;
+        }
+
+        @keyframes slide {
+
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+
+        }
+
+
+        /* =========================
+           PRODUCT CARD
+        ========================= */
+
+        .bz {
+            cursor: pointer;
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        .bz:hover {
+            transform: scale(1.03);
+        }
+
+
+        /* =========================
+           LOGIN / SIGNUP
+        ========================= */
+
+        #login,
+        #signup {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        #login.show,
+        #signup.show {
+            display: flex;
+        }
+
+
+        .logbox,
+        .singbox {
+            position: relative;
+            background: white;
+            width: 350px;
+            max-width: 90%;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        #close,
+        #sclose {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            border: none;
+            background: transparent;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .logbox input,
+        .singbox input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+        }
+
+
+        /* =========================
+           HIDE SCROLLBAR
+        ========================= */
+
+        html {
+            scrollbar-width: none;
+        }
+
+        html::-webkit-scrollbar {
+            width: 0;
+            height: 0;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+                        NAVBAR
+===================================================== -->
+
+<nav class="bg-white shadow-md px-5 py-4">
+
+    <div class="flex justify-between items-center">
+
+
+        <!-- LOGO -->
+
+        <h1 class="text-2xl font-bold">
+            My Store
+        </h1>
+
+
+        <!-- MENU -->
+
+        <ul class="hidden md:flex gap-7 items-center">
+
+            <li>Home</li>
+            <li>Categories</li>
+            <li>Products</li>
+            <li>Contact</li>
+
+            <li>❤️</li>
+
+            <li>🛒</li>
+
+            <li>👤</li>
+
+        </ul>
+
+
+        <!-- BUTTONS -->
+
+        <div class="flex gap-2">
+
+            <button
+                id="logbt"
+                class="bg-gray-200 px-5 py-2 rounded-full
+                       hover:bg-gray-400 shadow-md">
+
+                Login
+
+            </button>
+
+
+            <button
+                id="signbt"
+                class="bg-gray-200 px-5 py-2 rounded-full
+                       hover:bg-gray-400 shadow-md">
+
+                Sign Up
+
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+                        HOME
+===================================================== -->
+
+<div id="Home">
+
+
+    <!-- =========================
+             HERO SLIDER
+    ========================= -->
+
+    <div id="slider">
+
+        <div class="slider-track">
+
+            <img
+                src="d4.jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (1).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (2).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (3).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download5.jpg"
+                alt=""
+                class="card"
+            >
+
+
+            <!-- Duplicate images for continuous slider -->
+
+            <img
+                src="d4.jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (1).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (2).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download (3).jpg"
+                alt=""
+                class="card"
+            >
+
+            <img
+                src="download5.jpg"
+                alt=""
+                class="card"
+            >
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================================
+                     CATEGORIES
+    ================================================= -->
+
+    <section class="p-5">
+
+        <h2 class="text-center font-bold text-2xl mb-6">
+            Categories
+        </h2>
+
+
+        <div
+            class="grid grid-cols-4 lg:grid-cols-8
+                   gap-5 justify-items-center">
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/bc/0d/cb/bc0dcbcb2c489e0105c1f8de3f34b717.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Electronics</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/3a/79/c7/3a79c73734567ad5e976e874f67905da.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Fashion</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/05/9b/ba/059bbaf40b271bb4c15f89713367854a.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Home</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/12/1e/fd/121efd808e11f0a0a2646cc894696257.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Beauty</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/0d/eb/74/0deb74421222f139eae2f175e2c25b90.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Sports</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/76/c4/88/76c488be6f66f44b01c2a06a8143a667.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Accessories</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://i.pinimg.com/736x/b7/51/bf/b751bf18208f88e4ae89c9879a5bd099.jpg"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>Toys</h3>
+
+            </div>
+
+
+            <div class="text-center">
+
+                <img
+                    src="https://www.shutterstock.com/shutterstock/videos/3912688655/thumb/1.jpg?ip=x480"
+                    class="size-20 rounded-full"
+                >
+
+                <h3>More</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+                  FEATURED PRODUCTS
+    ================================================= -->
+
+    <section class="p-5">
+
+
+        <div class="flex justify-between items-center mb-5">
+
+            <h1 class="text-2xl font-bold">
+                Featured Products
+            </h1>
+
+            <h4>
+                View more →
+            </h4>
+
+        </div>
+
+
+        <div
+            class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+
+
+            <!-- ================= SPEAKER ================= -->
+
+            <div
+                class="bz shadow-md"
+                onclick="showSpeaker()">
+
+
+                <img
+                    src="https://i.pinimg.com/1200x/62/2a/b3/622ab3969b981da909b1c05596a6ea27.jpg"
+                    alt="Speaker"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+
+                <h2 class="text-lg font-bold mt-2">
+                    Speaker
+                </h2>
+
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+
+                    <span class="text-black">
+                        (138)
+                    </span>
+
+                </h3>
+
+
+                <p class="font-bold">
+                    ₹390
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= SHIRT ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/be/2f/e0/be2fe0cbd3ea1555d2f5c4b28facef30.jpg"
+                    alt="Shirt"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Shirt
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹290
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= LAPTOP ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/22/6f/c4/226fc4f222cd2b5ad760ca48cbe156fb.jpg"
+                    alt="Laptop"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Laptop
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹52000
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= SOFA ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/01/8c/16/018c16f3d99df37528cea3bc71f17c73.jpg"
+                    alt="Sofa"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Sofa
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹2500
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= MAKEUP ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/a8/af/a4/a8afa45c31fee6d3ec2c8093fad830da.jpg"
+                    alt="Makeup"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Makeup Set
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹5000
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= FOOTBALL ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/48/0c/3f/480c3f3275baf435d63d4c4bef30e8b4.jpg"
+                    alt="Football"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Football
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹1000
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= WATCH ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/1200x/72/46/57/724657a02f60753f5510e338eb7f7e2a.jpg"
+                    alt="Watch"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Watch
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹5000
+                </p>
+
+            </div>
+
+
+
+            <!-- ================= TEDDY ================= -->
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/736x/c8/50/58/c85058305c03c1951d42d971a692f7cf.jpg"
+                    alt="Teddy"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="text-lg font-bold mt-2">
+                    Teddy
+                </h2>
+
+                <h3 class="text-orange-500">
+                    ★★★★★
+                    <span class="text-black">(138)</span>
+                </h3>
+
+                <p class="font-bold">
+                    ₹5000
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+                     NEW ARRIVALS
+    ================================================= -->
+
+    <section class="p-5">
+
+        <h1 class="text-2xl font-bold mb-5">
+            New Arrivals
+        </h1>
+
+
+        <div
+            class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/1200x/63/09/53/630953a32b9a76020bda22b6bf77107c.jpg"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="font-bold mt-2">
+                    Tab
+                </h2>
+
+                <p>
+                    ₹1999
+                </p>
+
+            </div>
+
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/1200x/bc/59/a7/bc59a7e4e34dd49bbbac65d11827c84d.jpg"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="font-bold mt-2">
+                    Tshirt
+                </h2>
+
+                <p>
+                    ₹399
+                </p>
+
+            </div>
+
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/1200x/ba/63/3d/ba633dbbfc15a97e1e41c176efc17c1f.jpg"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="font-bold mt-2">
+                    Table
+                </h2>
+
+                <p>
+                    ₹52000
+                </p>
+
+            </div>
+
+
+            <div class="bz shadow-md">
+
+                <img
+                    src="https://i.pinimg.com/1200x/e7/4f/3a/e74f3a9df9d99ded7b9b2d31c0faf47b.jpg"
+                    class="w-full h-50 object-cover rounded-lg"
+                >
+
+                <h2 class="font-bold mt-2">
+                    Bag
+                </h2>
+
+                <p>
+                    ₹2500
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+<!-- =====================================================
+                  SPEAKER DETAIL PAGE
+===================================================== -->
+
+<div
+    id="speakerDetails"
+    class="hidden min-h-screen bg-gray-100 p-5">
+
+
+    <!-- BACK -->
+
+    <button
+        onclick="goHome()"
+        class="bg-black text-white px-5 py-2 rounded-full
+               hover:bg-gray-800 mb-6">
+
+        ← Back
+
+    </button>
+
+
+
+    <!-- PRODUCT -->
+
+    <div
+        class="max-w-6xl mx-auto bg-white rounded-2xl
+               shadow-md p-6 grid md:grid-cols-2 gap-10">
+
+
+        <!-- IMAGE -->
+
+        <div class="flex justify-center items-center">
+
+            <img
+                src="https://i.pinimg.com/1200x/62/2a/b3/622ab3969b981da909b1c05596a6ea27.jpg"
+                alt="Speaker"
+                class="w-full max-w-lg rounded-xl"
+            >
+
+        </div>
+
+
+
+        <!-- INFORMATION -->
+
+        <div class="flex flex-col justify-center">
+
+
+            <p class="text-gray-500 mb-2">
+                Electronics
+            </p>
+
+
+            <h1 class="text-4xl font-bold mb-4">
+                Bluetooth Speaker
+            </h1>
+
+
+            <h3 class="text-orange-500 text-xl mb-4">
+
+                ★★★★★
+
+                <span class="text-black text-sm">
+                    (138 Reviews)
+                </span>
+
+            </h3>
+
+
+            <h2 class="text-3xl font-bold mb-5">
+                ₹390
+            </h2>
+
+
+            <p class="text-gray-600 leading-7 mb-6">
+
+                Lorem ipsum dolor sit amet consectetur
+                adipisicing elit. Aperiam debitis dolore
+                hic voluptates nihil quibusdam, ea, ipsum
+                ducimus, provident laborum eum. Deserunt,
+                voluptatum minus? A minus laboriosam harum
+                quibusdam unde.
+
+            </p>
+
+
+            <!-- QUANTITY -->
+
+            <div class="flex items-center gap-4 mb-6">
+
+                <button
+                    class="border px-4 py-2 rounded-lg">
+
+                    −
+
+                </button>
+
+
+                <span class="text-xl">
+                    1
+                </span>
+
+
+                <button
+                    class="border px-4 py-2 rounded-lg">
+
+                    +
+
+                </button>
+
+            </div>
+
+
+
+            <!-- BUTTONS -->
+
+            <div class="flex gap-4">
+
+
+                <button
+                    class="bg-black text-white px-8 py-3
+                           rounded-full hover:bg-gray-800">
+
+                    Add to Cart
+
+                </button>
+
+
+                <button
+                    class="border border-black px-8 py-3
+                           rounded-full hover:bg-black
+                           hover:text-white">
+
+                    Buy Now
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                       LOGIN POPUP
+===================================================== -->
+
+<div
+    id="login"
+    class="hidden">
+
+
+    <div class="logbox">
+
+
+        <button
+            id="close"
+            type="button">
+
+            ×
+
+        </button>
+
+
+        <h2 class="text-center font-bold text-3xl">
+            Welcome
+        </h2>
+
+
+        <p class="mt-3 text-lg text-center">
+            Login
+        </p>
+
+
+        <br>
+
+
+        <form>
+
+            <label class="block">
+                Email
+            </label>
+
+            <input
+                id="email"
+                type="email"
+                placeholder="Enter your e-mail"
+                required
+            >
+
+
+            <label class="block">
+                Password
+            </label>
+
+            <input
+                id="pass"
+                type="password"
+                placeholder="Enter your password"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="bg-black text-white px-6 py-2
+                       rounded-full">
+
+                Login
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                      SIGNUP POPUP
+===================================================== -->
+
+<div
+    id="signup"
+    class="hidden">
+
+
+    <div class="singbox">
+
+
+        <button
+            id="sclose"
+            type="button">
+
+            ×
+
+        </button>
+
+
+        <h2 class="text-center font-bold text-2xl mb-5">
+            Sign Up
+        </h2>
+
+
+        <form>
+
+
+            <label>
+                Username
+            </label>
+
+            <input
+                id="name"
+                type="text"
+                placeholder="Username"
+                required
+            >
+
+
+            <label>
+                Email
+            </label>
+
+            <input
+                id="semail"
+                type="email"
+                placeholder="Email"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                id="spass"
+                type="password"
+                placeholder="Password"
+                required
+            >
+
+
+            <label>
+                Confirm Password
+            </label>
+
+            <input
+                id="cpass"
+                type="password"
+                placeholder="Confirm Password"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="bg-black text-white px-6 py-2
+                       rounded-full">
+
+                Sign Up
+
+            </button>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                       JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+// =====================================================
+// SPEAKER DETAILS
+// =====================================================
+
+function showSpeaker() {
+
+    document
+        .getElementById("Home")
+        .classList.add("hidden");
+
+
+    document
+        .getElementById("speakerDetails")
+        .classList.remove("hidden");
+
+
+    window.scrollTo(0, 0);
+
+}
+
+
+function goHome() {
+
+    document
+        .getElementById("speakerDetails")
+        .classList.add("hidden");
+
+
+    document
+        .getElementById("Home")
+        .classList.remove("hidden");
+
+
+    window.scrollTo(0, 0);
+
+}
+
+
+
+// =====================================================
+// LOGIN
+// =====================================================
+
+const logbt =
+    document.getElementById("logbt");
+
+const login =
+    document.getElementById("login");
+
+const close =
+    document.getElementById("close");
+
+const loginForm =
+    document.querySelector("#login form");
+
+
+// OPEN LOGIN
+
+logbt.addEventListener("click", function () {
+
+    login.classList.add("show");
+
+});
+
+
+// CLOSE LOGIN
+
+close.addEventListener("click", function () {
+
+    login.classList.remove("show");
+
+});
+
+
+// CLOSE LOGIN OUTSIDE
+
+login.addEventListener("click", function (event) {
+
+    if (event.target === login) {
+
+        login.classList.remove("show");
+
+    }
+
+});
+
+
+// LOGIN FORM
+
+loginForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+
+    const email =
+        document.getElementById("email").value;
+
+    const password =
+        document.getElementById("pass").value;
+
+
+    if (email === "" || password === "") {
+
+        alert("Please enter email and password");
+
+        return;
+
+    }
+
+
+    alert("Login successful!");
+
+
+    login.classList.remove("show");
+
+    loginForm.reset();
+
+});
+
+
+
+// =====================================================
+// SIGNUP
+// =====================================================
+
+const signbt =
+    document.getElementById("signbt");
+
+const signup =
+    document.getElementById("signup");
+
+const sclose =
+    document.getElementById("sclose");
+
+const signupForm =
+    document.querySelector("#signup form");
+
+
+// OPEN SIGNUP
+
+signbt.addEventListener("click", function () {
+
+    signup.classList.add("show");
+
+});
+
+
+// CLOSE SIGNUP
+
+sclose.addEventListener("click", function () {
+
+    signup.classList.remove("show");
+
+});
+
+
+// CLOSE SIGNUP OUTSIDE
+
+signup.addEventListener("click", function (event) {
+
+    if (event.target === signup) {
+
+        signup.classList.remove("show");
+
+    }
+
+});
+
+
+// SIGNUP FORM
+
+signupForm.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("name").value;
+
+    const email =
+        document.getElementById("semail").value;
+
+    const password =
+        document.getElementById("spass").value;
+
+    const confirmPassword =
+        document.getElementById("cpass").value;
+
+
+    if (
+        name === "" ||
+        email === "" ||
+        password === "" ||
+        confirmPassword === ""
+    ) {
+
+        alert("Please fill all fields");
+
+        return;
+
+    }
+
+
+    if (password !== confirmPassword) {
+
+        alert("Passwords do not match");
+
+        return;
+
+    }
+
+
+    alert("Signup successful!");
+
+
+    signup.classList.remove("show");
+
+    signupForm.reset();
+
+}
+
+);
+
+</script>
+
+</body>
+
+</html>

@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <title>Trivoxa</title>
 
+
 </head>
 
 <body>
@@ -39,12 +40,31 @@
             <li> 🛒</li>
             <li> 👤 </li>
         </ul>
-        <button
+        <button id="logbt"
             class=" bg-gray-200 w-30 h-8 rounded-full hover:bg-gray-400 shadow-md hover:shadow-md/50 sm:w-20">Login</button>
-        <button class="bg-gray-200 w-30 h-8 rounded-full hover:bg-gray-400 shadow-md hover:shadow-md/50 sm:w-20">Sign
-            in</button>
+        <button id="signbt"
+            class="bg-gray-200 w-30 h-8 rounded-full hover:bg-gray-400 shadow-md hover:shadow-md/50 sm:w-20">Sign
+            up</button>
 
     </nav>
+
+    <div id="Home">
+        <div id="slider">
+            <div class="slider-track">
+                <img src="d4.jpg" alt="" class="card">
+                <img src="download (1).jpg" alt="" class="card">
+                <img src="download (2).jpg" alt="" class="card">
+                <img src="download (3).jpg" alt="" class="card">
+                <img src="download5.jpg" alt="" class="card">
+
+                <img src="d4.jpg" alt="" class="card">
+                <img src="download (1).jpg" alt="" class="card">
+                <img src="download (2).jpg" alt="" class="card">
+                <img src="download (3).jpg" alt="" class="card">
+                <img src="download5.jpg" alt="" class="card">
+            </div>
+        </div>
+    </div>
     <div id="Featured Products" class="ct">
         <h2 class=" text-center font-bold text-xl">Categories</h2>
         <div id="Categories" class=" grid grid-cols-4 lg:grid-cols-8  justify-items-center">
@@ -96,125 +116,270 @@
     </div>
 
     <div id="Featured Products" class="fp ">
-       <div class="ftext">
-         <h1 class="text-xl font-bold">Featured Products</h1>
-         <h4>view more</h4>
-       </div>
-       
-       <div class="grid grid-cols-2 lg:grid-cols-4 ">
-         <div class="bz border-1 w-70 shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/62/2a/b3/622ab3969b981da909b1c05596a6ea27.jpg" alt="" class="w-60 h-50 ">
-            <h2>Speaker</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹390</p>
+        <div class="ftext">
+            <h1 class="text-xl font-bold">Featured Products</h1>
+            <h4>view more →</h4>
         </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/be/2f/e0/be2fe0cbd3ea1555d2f5c4b28facef30.jpg" alt="" class="w-60 h-50">
-            <h2>Shirt</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹290</p>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 ">
+            <div class="bz border-1 w-70 shadow-md/20" onclick="show()">
+                <a href="a.html"><img src="https://i.pinimg.com/1200x/62/2a/b3/622ab3969b981da909b1c05596a6ea27.jpg"
+                        alt="" class="w-60 h-50 "></a>
+                <h2>Speaker</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹390</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/be/2f/e0/be2fe0cbd3ea1555d2f5c4b28facef30.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Shirt</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹290</p>
+            </div>
+            <div class="bz border-1 w-70 h-80 shadow-md/20">
+                <img src="https://i.pinimg.com/736x/22/6f/c4/226fc4f222cd2b5ad760ca48cbe156fb.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Laptop</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹52000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/01/8c/16/018c16f3d99df37528cea3bc71f17c73.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Sofa</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹2500</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/a8/af/a4/a8afa45c31fee6d3ec2c8093fad830da.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Makeup set</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/48/0c/3f/480c3f3275baf435d63d4c4bef30e8b4.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Footbal</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹1000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/72/46/57/724657a02f60753f5510e338eb7f7e2a.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Watch</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/c8/50/58/c85058305c03c1951d42d971a692f7cf.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Teddy</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
         </div>
-        <div class="bz border-1 w-70 h-80 shadow-md/20">
-            <img src="https://i.pinimg.com/736x/22/6f/c4/226fc4f222cd2b5ad760ca48cbe156fb.jpg" alt="" class="w-60 h-50">
-            <h2>Laptop</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹52000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/01/8c/16/018c16f3d99df37528cea3bc71f17c73.jpg" alt="" class="w-60 h-50">
-            <h2>Sofa</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹2500</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/a8/af/a4/a8afa45c31fee6d3ec2c8093fad830da.jpg" alt="" class="w-60 h-50">
-            <h2>Makeup set</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/48/0c/3f/480c3f3275baf435d63d4c4bef30e8b4.jpg" alt="" class="w-60 h-50">
-            <h2>Footbal</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹1000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/72/46/57/724657a02f60753f5510e338eb7f7e2a.jpg" alt="" class="w-60 h-50">
-            <h2>Watch</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/c8/50/58/c85058305c03c1951d42d971a692f7cf.jpg" alt="" class="w-60 h-50">
-            <h2>Teddy</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-       </div>
-    </div>
-    
-    <div id="New" class="fp ">
-       <div class="ftext">
-         <h1 class="text-xl font-bold">New Arrives</h1>
-         <h4>view more</h4>
-       </div>
-       
-       <div class="grid grid-cols-2 lg:grid-cols-4 ">
-         <div class="bz border-1 w-70 shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/63/09/53/630953a32b9a76020bda22b6bf77107c.jpg" alt="" class="w-60 h-50 ">
-            <h2>Tab</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹1999</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/bc/59/a7/bc59a7e4e34dd49bbbac65d11827c84d.jpg" alt="" class="w-60 h-50">
-            <h2>Tshirt</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹399</p>
-        </div>
-        <div class="bz border-1 w-70 h-80 shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/ba/63/3d/ba633dbbfc15a97e1e41c176efc17c1f.jpg" alt="" class="w-60 h-50">
-            <h2>Table</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹52000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/e7/4f/3a/e74f3a9df9d99ded7b9b2d31c0faf47b.jpg" alt="" class="w-60 h-50">
-            <h2>Bag</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹2500</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/1e/f9/30/1ef930e9356e0cda6124d45933982117.jpg" alt="" class="w-60 h-50">
-            <h2>Mirror</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/8a/c4/9c/8ac49c52d804d503b2ce2385051166dc.jpg" alt="" class="w-60 h-50">
-            <h2>Jersey</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹1000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/736x/ed/fa/1d/edfa1d3d7ce5309af5188912380d3688.jpg" alt="" class="w-60 h-50">
-            <h2>Watch</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-        <div class="bz border-1 w-70  shadow-md/20">
-            <img src="https://i.pinimg.com/1200x/0b/49/5d/0b495dfe47cd66e9a4205b5100b93abd.jpg" alt="" class="w-60 h-50">
-            <h2>Car</h2>
-           <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3> 
-            <p>₹5000</p>
-        </div>
-       </div>
     </div>
 
-    <script src="index.jsx">
+    <div id="New" class="fp ">
+        <div class="ftext">
+            <h1 class="text-xl font-bold">New Arrives</h1>
+            <h4>view more →</h4>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 ">
+            <div class="bz border-1 w-70 shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/63/09/53/630953a32b9a76020bda22b6bf77107c.jpg" alt=""
+                    class="w-60 h-50 ">
+                <h2>Tab</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹1999</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/bc/59/a7/bc59a7e4e34dd49bbbac65d11827c84d.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Tshirt</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹399</p>
+            </div>
+            <div class="bz border-1 w-70 h-80 shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/ba/63/3d/ba633dbbfc15a97e1e41c176efc17c1f.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Table</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹52000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/e7/4f/3a/e74f3a9df9d99ded7b9b2d31c0faf47b.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Bag</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹2500</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/1e/f9/30/1ef930e9356e0cda6124d45933982117.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Mirror</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/8a/c4/9c/8ac49c52d804d503b2ce2385051166dc.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Jersey</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹1000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/736x/ed/fa/1d/edfa1d3d7ce5309af5188912380d3688.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Watch</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
+            <div class="bz border-1 w-70  shadow-md/20">
+                <img src="https://i.pinimg.com/1200x/0b/49/5d/0b495dfe47cd66e9a4205b5100b93abd.jpg" alt=""
+                    class="w-60 h-50">
+                <h2>Car</h2>
+                <h3 class="text-orange-500">★★★★★<span class="text-black">(138)</span></h3>
+                <p>₹5000</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="login">
+        <div class="logbox">
+            <button id="close">×</button>
+            <h2 class="text-center font-bold text-3xl">Welcome </h2>
+            <p class="mt-3 text-lg  text-center">Login</p><br>
+
+            <form action="">
+                <label for="" class="block">Email</label><input id="email" type="text" class="border-1 rounded-md"
+                    placeholder="Enter your e-mail" required><br>
+                <label for="" class="block">Password</label><input id="pass" type="password" class="border-1 rounded-md"
+                    placeholder="Enter your password" required><br><br>
+                <button type="submit" class="logs border-1 rounded-full">Login</button>
+            </form>
+        </div>
+
+    </div>
+
+    <div id="signup">
+        <div class="signbox">
+            <button id="sclose">×</button>
+            <h2 class="text-center font-bold text-3xl">Sign up</h2>
+            <form action="" id="sform">
+                <label class="block">Username</label><input type="text" id="uname" class="border-1 rounded-md"
+                    placeholder="Enter your username" required>
+                <label class="block">Email</label><input type="email" id="email" class="border-1 rounded-md"
+                    placeholder="Enter your e-mail" required>
+                <label class="block">Password</label><input type="password" id="passa" class="border-1 rounded-md"
+                    placeholder="Enter your password" required><br><br>
+                <button type="submit" class="sing border-1 rounded-full"> sign up</button>
+            </form>
+        </div>
+    </div>
+
+    <h1 class="text-center font-bold text-3xl">Brands</h1>
+    <div id="Brands" class="brn bg-black text-white flex justify-between ">
+        <h1>Apple</h1>
+        <h1>Samsung</h1>
+        <h1>Sony</h1>
+        <h1>Nike</h1>
+        <h1>Adidas</h1>
+        <h1>Puma</h1>
+        <h1>Philips</h1>
+        <h1>LG</h1>
+        <h1>Godrej</h1>
+
+    </div>
+    <br><br>
+
+    <div class="trivoxa bg-black text-white">
+        <div class=" grid grid-cols-4 gap-20">
+            <div class="tri">
+                <h1 class=" font-bold text-2xl">TRIVOXA</h1>
+
+                <p>Smart choices.Better living.</p>
+                <br>
+                <p>Trivoxa is your one stop Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eligendi, quaerat!
+                </p>
+                <div class="flex size-10 cursor-pointer">
+                    <img src="https://i.pinimg.com/736x/12/64/70/126470ffec5d7d1daf53ae22a20e5af6.jpg" alt="">
+                    <img src="https://i.pinimg.com/1200x/4f/74/7e/4f747ed96769c0d8a939f98ad23f371b.jpg" alt="">
+                    <img src="https://i.pinimg.com/736x/75/ec/0d/75ec0d34bc2e5e9a396f86c3c7822a09.jpg" alt="">
+                    <img src="https://i.pinimg.com/736x/7a/5d/56/7a5d56c5e22d6fed8d72eeb70329f5f5.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="cursor-pointer">
+                <h1>SHOP</h1>
+                <p>> &nbsp; All Categories</p>
+                <p>> &nbsp;Featured Products</p>
+                <p>> &nbsp;Best sellers</p>
+                <p>> &nbsp;New Arrivals</p>
+                <p>> &nbsp;Flash Sale</p>
+                <p>> &nbsp;Offers</p>
+            </div>
+
+            <div class="cursor-pointer">
+                <h1>CUSTOMER SERVICE</h1>
+                <p>> &nbsp;Help Center</p>
+                <p>> &nbsp;Track Your Order</p>
+                <p>> &nbsp;Returns & Refunds</p>
+                <p>> &nbsp;Shipping POlicy</p>
+                <p>> &nbsp;Payment Methods</p>
+                <p>> &nbsp;FAQs</p>
+            </div>
+
+            <div class="cursor-pointer">
+                <h1>ABOUT TRIVOXA</h1>
+                <p>>&nbsp;About Us</p>
+                <p>>&nbsp;Our Story</p>
+                <p>>&nbsp;Careers</p>
+                <p>>&nbsp;Privacy Policy</p>
+                <p>>&nbsp;Terms & Conditions</p>
+                <p>>&nbsp;Contact Us</p>
+                 
+            </div>
+            
+
+           <hr class="border-white w-370">
+           <br>
+    </div>
+    <div class="grid grid-cols-4 gap-20">
+         <div>
+                <h1>100% Original Products</h1>
+            <p>we deal only in authentic and qality products</p>
+            </div>
+
+            <div>
+                <h1>Easy Returns</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, modi?</p>
+            </div>
+
+           <div>
+             <h1>24/7 Support</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+           </div>
+
+           <div>
+             <h1>Multiple Payment Options</h1>
+            <p>upi,cards,net banking and wallets</p>
+           </div>
+        </div>
+        <br>
+        <hr class="border-white w-370">
+        <h1 class="text-center">© 2026 Trivoxa. All Rights Reserved.</h1>
+    </div>
+
+    
+
+
+    <script src="index.js">
 
     </script>
-    
+
 </body>
 
 </html>
